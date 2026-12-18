@@ -32,7 +32,7 @@ body {
 }
 
 main {
-  width: min(960px, 100% - 2rem);
+  width: min(480px, 100% - 2rem);
   margin: 1.5rem auto;
 }
 
@@ -101,4 +101,17 @@ td {
 
 th {
   background: #e6edf4;
+}
+
+.caixa {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: #fff;
+  border: 1px solid #d9e0e7;
+  border-radius: 8px;
+}
+
+.erro {
+  margin-top: 1rem;
+  color: #b00020;
 }
